@@ -1,0 +1,1 @@
+import{rn as D}from"./main-2UCLLCWF.js";var o=D(`App`,{web:()=>import(`./chunk-DkLapP6r.js`).then(e=>new e.AppWeb)});export{o as App};

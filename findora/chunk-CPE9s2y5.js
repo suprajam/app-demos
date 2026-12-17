@@ -1,0 +1,1 @@
+import{rn as D}from"./main-2UCLLCWF.js";var t=D(`Browser`,{web:()=>import(`./chunk-CaVqqpr0.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
