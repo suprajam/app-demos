@@ -1,0 +1,1 @@
+import{rn as D}from"./main-UAQUN4JJ.js";var t=D(`Browser`,{web:()=>import(`./chunk-Ca1bGMo8.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
