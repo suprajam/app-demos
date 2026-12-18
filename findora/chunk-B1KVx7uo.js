@@ -1,0 +1,1 @@
+import{vn as D}from"./main-S7YYHKAE.js";var t=D(`Browser`,{web:()=>import(`./chunk-BanEl-ma.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
