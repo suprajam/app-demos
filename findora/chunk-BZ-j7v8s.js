@@ -1,0 +1,1 @@
+import{vn as D}from"./main-HOZCBPGE.js";var o=D(`App`,{web:()=>import(`./chunk-Cy-V8M1r.js`).then(e=>new e.AppWeb)});export{o as App};
