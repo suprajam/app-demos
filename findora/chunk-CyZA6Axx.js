@@ -1,0 +1,1 @@
+import{vn as D}from"./main-LSPIYKLM.js";var o=D(`App`,{web:()=>import(`./chunk-DM6-hLjC.js`).then(e=>new e.AppWeb)});export{o as App};
