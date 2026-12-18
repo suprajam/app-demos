@@ -1,0 +1,1 @@
+import{rn as D}from"./main-FRBBKT7A.js";var t=D(`Browser`,{web:()=>import(`./chunk-Cr__lPcR.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
