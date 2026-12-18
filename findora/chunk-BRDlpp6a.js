@@ -1,0 +1,1 @@
+import{gn as D}from"./main-SG4CYZQX.js";var t=D(`Browser`,{web:()=>import(`./chunk-CVcSJSt0.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
