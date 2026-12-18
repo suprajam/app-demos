@@ -1,0 +1,1 @@
+import{an as D}from"./main-GHUCVOPK.js";var t=D(`Browser`,{web:()=>import(`./chunk-6o70r0CS.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

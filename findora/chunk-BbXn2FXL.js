@@ -1,0 +1,1 @@
+import{an as D}from"./main-GHUCVOPK.js";var t=D(`Share`,{web:()=>import(`./chunk-DGOIGCh9.js`).then(r=>new r.ShareWeb)});export{t};
