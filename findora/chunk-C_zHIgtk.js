@@ -1,0 +1,1 @@
+import{Pn as D}from"./main-LJL2ORXC.js";var t=D(`Browser`,{web:()=>import(`./chunk-ByBpfmEI.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
