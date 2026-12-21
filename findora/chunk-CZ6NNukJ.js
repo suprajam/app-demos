@@ -1,0 +1,1 @@
+import{Cn as D}from"./main-YMK2XMEE.js";var o=D(`App`,{web:()=>import(`./chunk-DAJOiB3b.js`).then(e=>new e.AppWeb)});export{o as App};
