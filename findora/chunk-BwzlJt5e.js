@@ -1,0 +1,1 @@
+import{Cn as D}from"./main-HDKQINJO.js";var o=D(`App`,{web:()=>import(`./chunk-C5xbhYr2.js`).then(e=>new e.AppWeb)});export{o as App};

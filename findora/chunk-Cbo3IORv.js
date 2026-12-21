@@ -1,0 +1,1 @@
+import{Cn as D}from"./main-HDKQINJO.js";var t=D(`Browser`,{web:()=>import(`./chunk-COfDtvOL.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
