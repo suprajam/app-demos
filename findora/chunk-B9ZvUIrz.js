@@ -1,0 +1,1 @@
+import{Pn as D}from"./main-E3ZNVMMP.js";var o=D(`App`,{web:()=>import(`./chunk-C2WmFwnl.js`).then(e=>new e.AppWeb)});export{o as App};
