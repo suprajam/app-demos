@@ -1,0 +1,1 @@
+import{Cn as D}from"./main-LYAHVWN2.js";var o=D(`App`,{web:()=>import(`./chunk-fybOmpeJ.js`).then(e=>new e.AppWeb)});export{o as App};
