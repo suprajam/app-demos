@@ -1,0 +1,1 @@
+import{Nn as D}from"./main-NXPABWLP.js";var t=D(`Browser`,{web:()=>import(`./chunk-ifEpAwAj.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

@@ -1,0 +1,1 @@
+import{Nn as D}from"./main-NXPABWLP.js";var o=D(`App`,{web:()=>import(`./chunk-Dhmjz5tA.js`).then(e=>new e.AppWeb)});export{o as App};
