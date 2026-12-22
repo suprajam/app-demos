@@ -1,1 +1,0 @@
-import{On as D}from"./main-VFOFLF4K.js";var t=D(`Browser`,{web:()=>import(`./chunk-QZyw2kTx.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

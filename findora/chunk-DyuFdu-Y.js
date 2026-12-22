@@ -1,1 +1,0 @@
-import{bn as D}from"./main-WBU5JMNU.js";var t=D(`Browser`,{web:()=>import(`./chunk-t76SE1xG.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

@@ -1,1 +1,0 @@
-import{ct as D}from"./main-STUGZWHL.js";var o=D(`App`,{web:()=>import(`./chunk-CegS569S.js`).then(e=>new e.AppWeb)});export{o as App};

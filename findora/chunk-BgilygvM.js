@@ -1,1 +1,0 @@
-import{Mn as D}from"./main-NZFVL6PD.js";var o=D(`App`,{web:()=>import(`./chunk-COiy-0vB.js`).then(e=>new e.AppWeb)});export{o as App};

@@ -1,1 +1,0 @@
-import{On as D}from"./main-NIJV6LFI.js";var o=D(`App`,{web:()=>import(`./chunk-CUy4-QAp.js`).then(e=>new e.AppWeb)});export{o as App};

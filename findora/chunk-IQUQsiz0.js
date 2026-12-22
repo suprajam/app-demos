@@ -1,1 +1,0 @@
-import{On as D}from"./main-SV3WEL5R.js";var t=D(`Browser`,{web:()=>import(`./chunk-DFiGUjAb.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

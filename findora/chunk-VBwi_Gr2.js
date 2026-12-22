@@ -1,1 +1,0 @@
-import{kn as D}from"./main-W2BWABPV.js";var o=D(`App`,{web:()=>import(`./chunk-wN_CKENV.js`).then(e=>new e.AppWeb)});export{o as App};

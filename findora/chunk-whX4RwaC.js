@@ -1,1 +1,0 @@
-import{yn as D}from"./main-NI2SZ4DM.js";var o=D(`App`,{web:()=>import(`./chunk-Ie5v2GiN.js`).then(e=>new e.AppWeb)});export{o as App};

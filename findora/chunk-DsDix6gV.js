@@ -1,1 +1,0 @@
-import{bn as D}from"./main-FTNRRGO2.js";var o=D(`App`,{web:()=>import(`./chunk-BORCiVaH.js`).then(e=>new e.AppWeb)});export{o as App};

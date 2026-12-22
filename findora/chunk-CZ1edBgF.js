@@ -1,1 +1,0 @@
-import{Pn as D}from"./main-RXLJKC7W.js";var t=D(`Browser`,{web:()=>import(`./chunk-oDJc0g_J.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

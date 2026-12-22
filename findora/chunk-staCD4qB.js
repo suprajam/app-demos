@@ -1,0 +1,1 @@
+import{Nn as D}from"./main-DYDNP5C5.js";var t=D(`Browser`,{web:()=>import(`./chunk-DTDpsLI8.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

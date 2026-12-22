@@ -1,1 +1,0 @@
-import{bn as D}from"./main-VHJNGWR2.js";var t=D(`Browser`,{web:()=>import(`./chunk-MqGd2ZGu.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

@@ -1,1 +1,0 @@
-import{xn as D}from"./main-U2ZJ5VDM.js";var o=D(`App`,{web:()=>import(`./chunk-Bm6ZCR8b.js`).then(e=>new e.AppWeb)});export{o as App};

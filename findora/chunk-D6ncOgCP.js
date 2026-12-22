@@ -1,1 +1,0 @@
-import{Mn as D}from"./main-NZFVL6PD.js";var t=D(`Browser`,{web:()=>import(`./chunk-ta32eUH-.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

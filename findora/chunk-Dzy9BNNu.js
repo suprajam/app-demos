@@ -1,1 +1,0 @@
-import{vn as D}from"./main-LSPIYKLM.js";var t=D(`Browser`,{web:()=>import(`./chunk-CGVEFiSq.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

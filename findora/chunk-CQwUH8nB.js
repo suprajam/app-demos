@@ -1,1 +1,0 @@
-import{On as D}from"./main-VFOFLF4K.js";var o=D(`App`,{web:()=>import(`./chunk-BAz-XDX9.js`).then(e=>new e.AppWeb)});export{o as App};

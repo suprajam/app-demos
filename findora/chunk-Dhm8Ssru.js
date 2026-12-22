@@ -1,1 +1,0 @@
-import{Pn as D}from"./main-E3ZNVMMP.js";var t=D(`Browser`,{web:()=>import(`./chunk-CtsZTYKR.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

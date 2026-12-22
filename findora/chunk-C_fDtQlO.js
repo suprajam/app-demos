@@ -1,1 +1,0 @@
-import{kn as D}from"./main-KSFUGZAY.js";var o=D(`App`,{web:()=>import(`./chunk-B8Sjta9M.js`).then(e=>new e.AppWeb)});export{o as App};

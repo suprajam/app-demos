@@ -1,1 +1,0 @@
-import{Cn as D}from"./main-YMK2XMEE.js";var t=D(`Browser`,{web:()=>import(`./chunk-6a5YvcQz.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

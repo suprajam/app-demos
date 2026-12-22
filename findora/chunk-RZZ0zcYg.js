@@ -1,1 +1,0 @@
-import{bn as D}from"./main-FTNRRGO2.js";var t=D(`Browser`,{web:()=>import(`./chunk-DFuuBnVI.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

@@ -1,1 +1,0 @@
-import{Pn as D}from"./main-LJL2ORXC.js";var o=D(`App`,{web:()=>import(`./chunk-D76OPg90.js`).then(e=>new e.AppWeb)});export{o as App};

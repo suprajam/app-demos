@@ -1,0 +1,1 @@
+import{Nn as D}from"./main-DYDNP5C5.js";var o=D(`App`,{web:()=>import(`./chunk-lybEtFRp.js`).then(e=>new e.AppWeb)});export{o as App};

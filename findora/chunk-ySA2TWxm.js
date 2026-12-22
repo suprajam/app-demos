@@ -1,1 +1,0 @@
-import{kn as D}from"./main-KSFUGZAY.js";var t=D(`Browser`,{web:()=>import(`./chunk-D49-4yD2.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

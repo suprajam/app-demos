@@ -1,1 +1,0 @@
-import{Cn as D}from"./main-LYAHVWN2.js";var t=D(`Browser`,{web:()=>import(`./chunk-BA0qr4gI.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
