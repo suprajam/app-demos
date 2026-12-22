@@ -1,0 +1,1 @@
+import{On as D}from"./main-NIJV6LFI.js";var t=D(`Browser`,{web:()=>import(`./chunk-BK24kWFE.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
