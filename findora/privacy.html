@@ -126,7 +126,10 @@
       <p>
         If you separately authorize Drive backups, Findora uses your Google access token to save,
         list and retrieve encrypted inventory snapshots in its own Drive app data folder. This
-        permission does not grant access to unrelated Drive files. The iOS app also offers iCloud
+        permission does not grant access to unrelated Drive files. To renew expired access,
+        the app may send a Google refresh token to Findora’s authenticated Supabase function.
+        The function exchanges it with Google and checks that the Google account matches your
+        signed-in account. The function does not store that token. The iOS app also offers iCloud
         backups. Snapshots can include photos and receipts.
       </p>
       <p>
@@ -166,7 +169,10 @@
         payment or refund status.
       </p>
       <p>
-        In the hosted demo and mobile test builds, Contact us prepares a draft locally. If you share
+        Contact us prepares a draft locally. When signed in, choosing Email support sends your
+        name, verified email, topic, subject and message through Supabase to the Findora support
+        inbox and its administrator via Gmail. Support correspondence may remain in both mailboxes.
+        Request deletion through Contact us. If you share
         it, your selected messaging service and recipients receive what you choose to send.
       </p>
       <h2>Retention, access and deletion</h2>
@@ -185,10 +191,8 @@
         You can
         <a href="https://myaccount.google.com/connections">remove Findora’s Google connection</a> at
         any time. Revoking access prevents future use of that grant but does not erase existing
-        data. To request cloud account or data deletion, contact the developer who provided your
-        test access or use the support address on the Google consent screen. Specify the account and
-        the records you want removed. The developer may need to verify account ownership. The
-        <a href="./#/contact">contact form</a> helps you draft a request. You must send it yourself.
+        data. To request cloud account or data deletion, use the
+        <a href="delete-account.html">Findora deletion instructions</a>. You can start without signing in.
         Never include passwords, recovery keys or sign-in codes.
       </p>
 
