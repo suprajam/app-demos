@@ -1,0 +1,1 @@
+import{Zn as D}from"./main-WWHVDWIO.js";var o=D(`App`,{web:()=>import(`./chunk-GM2jmLBS.js`).then(e=>new e.AppWeb)});export{o as App};
