@@ -1,0 +1,1 @@
+import{Gn as D}from"./main-7UEEW3QF.js";var t=D(`Browser`,{web:()=>import(`./chunk-BxootSfl.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
