@@ -1,0 +1,1 @@
+import{Qn as D}from"./main-IGGLA55X.js";var t=D(`Browser`,{web:()=>import(`./chunk-DVY-A5oc.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

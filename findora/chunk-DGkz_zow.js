@@ -1,0 +1,1 @@
+import{Qn as D}from"./main-IGGLA55X.js";var o=D(`App`,{web:()=>import(`./chunk-CxTEWfrh.js`).then(e=>new e.AppWeb)});export{o as App};
