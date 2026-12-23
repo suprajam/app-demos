@@ -87,6 +87,19 @@
         requested backups. The app has no advertising and does not sell Google user data or use it
         to train AI models.
       </p>
+      <h2>Email verification for sign-in help</h2>
+      <p>
+        When you request cloud sign-in help, Findora sends the address you enter to Supabase
+        and uses Gmail to send a one-time code. You may receive a code even if you have no
+        account. The code expires in 10 minutes. After verification, Findora checks your
+        sign-in options and requests a reset link only for a password account.
+      </p>
+      <p>
+        To limit abuse, Supabase stores a challenge identifier, hashed email and network
+        identifiers, a keyed check of the code, a timestamp and an attempt count. Requests
+        older than 24 hours are cleared when a new code is requested. Email providers may
+        retain messages. Email verification cannot unlock an encrypted device profile.
+      </p>
       <h2>What stays on your device?</h2>
       <p>
         Findora uses browser or app storage for your inventory, preferences, pending edits and

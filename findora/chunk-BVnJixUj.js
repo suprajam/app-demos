@@ -1,0 +1,1 @@
+import{Qn as D}from"./main-WZJYQVG2.js";var t=D(`Browser`,{web:()=>import(`./chunk-D3-FmRr3.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
