@@ -1,0 +1,1 @@
+import{Qn as D}from"./main-PTKTCCA7.js";var t=D(`Browser`,{web:()=>import(`./chunk-DT7eiGm_.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
