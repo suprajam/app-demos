@@ -1,0 +1,1 @@
+import{Wn as D}from"./main-BLRHF4WB.js";var t=D(`Browser`,{web:()=>import(`./chunk-DsZ0xr-T.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

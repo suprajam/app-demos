@@ -1,0 +1,1 @@
+import{Wn as D}from"./main-BLRHF4WB.js";var o=D(`App`,{web:()=>import(`./chunk-BGdzCMjb.js`).then(e=>new e.AppWeb)});export{o as App};
