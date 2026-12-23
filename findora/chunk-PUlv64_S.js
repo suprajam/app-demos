@@ -1,0 +1,1 @@
+import{Qn as D}from"./main-U5KCT26S.js";var t=D(`Browser`,{web:()=>import(`./chunk-BKLeXUpu.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
