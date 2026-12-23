@@ -138,6 +138,18 @@
         now. Keep the recovery code separately. Turning off automatic backups leaves previous
         snapshots in place.
       </p>
+      <h2>Portable backup recovery</h2>
+      <p>New file exports use a password chosen on your device. If you enable email recovery,
+        Findora sends a random file key over a secure connection to its recovery service.
+        The service encrypts the key for your verified account and returns it for storage
+        inside the file. This means the service can recover the key. The file contents and
+        your backup password are not sent for email recovery. The original account and email
+        address are required. Older files and password-only files cannot use this option.</p>
+      <p>When requested, a code is sent only to your verified email address. A keyed check,
+        account ID, timestamp and attempt count are stored for verification. Codes expire
+        after ten minutes. Expired records are removed when new codes are requested or
+        the account is deleted. Email providers may retain messages. Save a password-only
+        copy before changing your email or deleting your account.</p>
       <h2>Optional Hey Findora on Android</h2>
       <p>
         Enable listening on Home to keep the microphone active while the screen is locked or the app
