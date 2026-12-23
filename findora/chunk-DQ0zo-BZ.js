@@ -1,0 +1,1 @@
+import{Qn as D}from"./main-FNTC3R5P.js";var t=D(`Browser`,{web:()=>import(`./chunk-DNZ_O3Mp.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

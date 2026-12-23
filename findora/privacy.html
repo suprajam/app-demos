@@ -91,8 +91,9 @@
       <p>
         When you request cloud sign-in help, Findora sends the address you enter to Supabase
         and uses Gmail to send a one-time code. You may receive a code even if you have no
-        account. The code expires in 10 minutes. After verification, Findora checks your
-        sign-in options and requests a reset link only for a password account.
+        account. The code expires in 10 minutes. After verification, Findora requests a
+        reset link for an existing account. Otherwise it opens registration with your email
+        address filled in. Registration requires a separate submission.
       </p>
       <p>
         To limit abuse, Supabase stores a challenge identifier, hashed email and network
