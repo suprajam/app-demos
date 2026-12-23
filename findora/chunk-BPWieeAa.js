@@ -1,0 +1,1 @@
+import{Qn as D}from"./main-KLOEXIHM.js";var t=D(`Browser`,{web:()=>import(`./chunk-DeWQTzJY.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
