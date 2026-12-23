@@ -1,0 +1,1 @@
+import{Qn as D}from"./main-WJP2QJMX.js";var t=D(`Browser`,{web:()=>import(`./chunk-DbhHKGWM.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
