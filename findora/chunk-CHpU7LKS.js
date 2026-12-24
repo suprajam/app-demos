@@ -1,0 +1,1 @@
+import{Qn as D}from"./main-MAFXPVBU.js";var t=D(`Browser`,{web:()=>import(`./chunk-cJFScp9z.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
