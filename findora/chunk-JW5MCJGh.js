@@ -1,0 +1,1 @@
+import{or as D}from"./main-RGNQWGBR.js";var t=D(`Browser`,{web:()=>import(`./chunk-26rpYuuN.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

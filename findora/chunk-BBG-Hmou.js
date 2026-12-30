@@ -1,0 +1,1 @@
+import{or as D}from"./main-RGNQWGBR.js";var o=D(`App`,{web:()=>import(`./chunk-Bza3doqr.js`).then(e=>new e.AppWeb)});export{o as App};
