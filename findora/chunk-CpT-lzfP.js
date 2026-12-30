@@ -1,0 +1,1 @@
+import{er as D}from"./main-KCGMBUDZ.js";var o=D(`App`,{web:()=>import(`./chunk-DqaBP214.js`).then(e=>new e.AppWeb)});export{o as App};

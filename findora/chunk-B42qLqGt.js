@@ -1,0 +1,1 @@
+import{er as D}from"./main-KCGMBUDZ.js";var t=D(`Browser`,{web:()=>import(`./chunk-XhoegGuY.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
