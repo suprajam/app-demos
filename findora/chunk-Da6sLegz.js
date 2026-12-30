@@ -1,0 +1,1 @@
+import{ar as D}from"./main-WYPO27BM.js";var t=D(`Browser`,{web:()=>import(`./chunk-Di5K6BT6.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
