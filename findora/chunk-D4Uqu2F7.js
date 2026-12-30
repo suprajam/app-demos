@@ -1,0 +1,1 @@
+import{or as D}from"./main-36ICAG2D.js";var t=D(`Browser`,{web:()=>import(`./chunk-DVoIzoP6.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

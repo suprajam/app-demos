@@ -1,0 +1,1 @@
+import{or as D}from"./main-36ICAG2D.js";var o=D(`App`,{web:()=>import(`./chunk-Dic1ZnTu.js`).then(e=>new e.AppWeb)});export{o as App};
