@@ -102,6 +102,7 @@
         retain messages. Email verification cannot unlock an encrypted device profile.
       </p>
       <h2>What stays on your device?</h2>
+      <p>Choosing a device profile keeps the profile local to this app or browser. It is separate from a cloud account, even if both use the same email. Keep a backup before clearing local data.</p>
       <p>
         Findora uses browser or app storage for your inventory, preferences, pending edits and
         sign-in sessions. Local image matching can use saved photos and labels to suggest names for
@@ -109,7 +110,7 @@
         parsing run locally.
       </p>
       <p>
-        The private vault stores encrypted entries on this device. Inventory sync and Findora
+        The private vault stores encrypted entries on this device. If you choose a web passkey, Findora stores its credential ID locally. Your passkey provider manages the key and may sync it. You need both the passkey and the passphrase to reopen that vault. Inventory sync and Findora
         backups exclude the vault. If you enable biometric access, the device checks your identity.
         Findora does not receive your fingerprint or face scan.
       </p>
@@ -164,6 +165,10 @@
         after ten minutes. Expired records are removed when new codes are requested or
         the account is deleted. Email providers may retain messages. Save a password-only
         copy before changing your email or deleting your account.</p>
+      <h2>Optional Hey Findora on the web</h2>
+      <p>When you opt in on a supported browser, speech recognition listens for a wake phrase
+        on the visible Home tab for one question. Your browser may send audio to its speech provider.
+        People nearby may hear the spoken answer. Stop listening or leave Home to end the session.</p>
       <h2>Optional Hey Findora on Android</h2>
       <p>
         Enable listening on Home to keep the microphone active while the screen is locked or the app
@@ -195,9 +200,14 @@
         labels, elapsed times and outcome categories for up to ten minutes without visual replay.
         Automatic replay is a separate, optional choice. If enabled, Findora starts LogRocket on
         later visits for the same profile on this device, including anyone using the same guest
-        profile. It can record clicks, scrolling, masked layouts on selected inventory screens,
+        profile. With your consent, signed-in replays include a stable alias derived from a profile
+        identifier so support can find related sessions. The same cloud profile has the same alias
+        across devices. Device profiles have separate aliases. Findora does not send your name,
+        email or original profile ID for identification. Guest and steps-only sessions have no
+        Findora alias. Replay can record clicks, scrolling, masked layouts on selected inventory screens,
         navigation and outcome categories, console levels and selected request paths, methods and
-        status codes. It masks text, images and input values and excludes account, vault and backup
+        status codes. Diagnostics include the app release. Replay flags slow or failed workspace requests.
+        You can add a replay link to a support draft. Sharing it connects the session to your contact details. It masks text, images and input values and excludes account, vault and backup
         contents, network headers and bodies, raw console arguments and automatic exception details.
         LogRocket may use session cookies and process browser, device and connection information.
         Turn off replay from the banner, Preferences or Contact us. Stopping or clearing local
