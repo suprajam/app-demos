@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Privacy policy | Findora</title>
+    <link rel="icon" href="mark.svg" />
+    <style>
+      body {
+        margin: 0;
+        background: #f6f8ff;
+        color: #172443;
+        font: 17px/1.65 system-ui;
+      }
+      main {
+        max-width: 680px;
+        margin: auto;
+        padding: 34px 6vw 80px;
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+      img {
+        vertical-align: middle;
+        margin-right: 8px;
+      }
+      a {
+        color: #263fc1;
+        text-underline-offset: 4px;
+      }
+      h1 {
+        line-height: 1.1;
+        font-size: clamp(36px, 7vw, 54px);
+        letter-spacing: -0.04em;
+        margin: 48px 0 8px;
+      }
+      h2 {
+        font-size: 22px;
+        line-height: 1.3;
+        margin: 34px 0 6px;
+      }
+      p {
+        margin: 9px 0;
+      }
+      small {
+        color: #506083;
+      }
+      nav a,
+      footer a {
+        display: inline-block;
+        padding-block: 6px;
+      }
+      footer {
+        margin-top: 38px;
+        border-top: 1px solid #cdd5ef;
+        padding-top: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="./"><img src="mark.svg" alt="" width="38" height="38" /><b>Findora</b></a
+        ><a href="privacy.html">Privacy policy</a><a href="terms.html">Demo terms</a>
+      </nav>
+      <h1>Privacy policy</h1>
+      <small>Updated 23 December 2026</small>
+      <p>
+        Findora helps you remember where you put belongings. You can use a local guest inventory
+        without signing in. Use sample data in the demo.
+      </p>
+      <h2>Sign-in and Google user data</h2>
+      <p>
+        When you sign in with Google, Findora uses Supabase Authentication to receive your account
+        identifier, email and basic profile information such as your name and profile image. These
+        details identify your account and let you access your profile and optional cloud features.
+        GitHub sign-in also uses Supabase. Supabase stores the account record and your browser or
+        app stores session credentials. You can optionally save your city and phone number in your
+        profile.
+      </p>
+      <p>
+        Standard Google login requests email and profile access. The separate Drive option requires
+        additional consent. Findora uses Google data for sign-in, account features you choose and
+        requested backups. The app has no advertising and does not sell Google user data or use it
+        to train AI models.
+      </p>
+      <h2>Email verification for sign-in help</h2>
+      <p>
+        When you request cloud sign-in help, Findora sends the address you enter to Supabase
+        and uses Gmail to send a one-time code. You may receive a code even if you have no
+        account. The code expires in 10 minutes. After verification, Findora requests a
+        reset link for an existing account. Otherwise it opens registration with your email
+        address filled in. Registration requires a separate submission.
+      </p>
+      <p>
+        To limit abuse, Supabase stores a challenge identifier, hashed email and network
+        identifiers, a keyed check of the code, a timestamp and an attempt count. Requests
+        older than 24 hours are cleared when a new code is requested. Email providers may
+        retain messages. Email verification cannot unlock an encrypted device profile.
+      </p>
+      <h2>What stays on your device?</h2>
+      <p>Choosing a device profile keeps the profile local to this app or browser. It is separate from a cloud account, even if both use the same email. Keep a backup before clearing local data.</p>
+      <p>
+        Findora uses browser or app storage for your inventory, preferences, pending edits and
+        sign-in sessions. Local image matching can use saved photos and labels to suggest names for
+        similar objects. Review the suggestions before saving. Receipt text recognition and command
+        parsing run locally.
+      </p>
+      <p>
+        The private vault stores encrypted entries on this device. If you choose a web passkey, Findora stores its credential ID locally. Your passkey provider manages the key and may sync it. You need both the passkey and the passphrase to reopen that vault. Inventory sync and Findora
+        backups exclude the vault. If you enable biometric access, the device checks your identity.
+        Findora does not receive your fingerprint or face scan.
+      </p>
+      <h2>What leaves your device?</h2>
+      <p>
+        <strong>Personal sync.</strong> If enabled, Supabase stores item details such as names,
+        models, aliases, locations, movement history, loan details, warranty dates and planning
+        information. Personal sync excludes photos, receipts and vault entries. Pending edits and
+        deletions can sync when you reconnect.
+      </p>
+      <p>
+        <strong>Family board.</strong> Supabase stores selected names and locations with account
+        identifiers so authorized members can view or update shared cards according to their
+        permissions.
+      </p>
+      <p>
+        <strong>Shared workspaces.</strong> Saving in a connected workspace sends workspace
+        inventory to Supabase. This can include photos, receipts, borrower names, item history and
+        asset details. The service also processes memberships, roles, invitations and activity
+        records. Check the active workspace and its members before adding an item. Revoking access
+        cannot retrieve copies already saved by other people.
+      </p>
+      <p>
+        <strong>Exports and sharing.</strong> Anyone who receives a shared message, file or printed
+        label can keep or forward it. Review names, locations and attachments before sharing.
+      </p>
+      <h2>Backups and Google Drive</h2>
+      <p>Temporary snapshots are encrypted on your device before upload to Supabase. The restore key stays in your private code. Only the same signed-in account can retrieve the encrypted snapshot for seven days. Expired snapshots are removed hourly.</p>
+      <p>
+        If you separately authorize Drive backups, Findora uses your Google access token to save,
+        list and retrieve encrypted inventory snapshots in its own Drive app data folder. This
+        permission does not grant access to unrelated Drive files. To renew expired access, the app
+        may send a Google refresh token to Findora’s authenticated Supabase function. The function
+        exchanges it with Google and checks that the Google account matches your signed-in account.
+        The function does not store that token. The iOS app also offers iCloud backups. Snapshots
+        can include photos and receipts.
+      </p>
+      <p>
+        Automatic backup is optional. Enabling it stores a schedule and encryption key on this
+        device. Findora can upload changes up to once an hour while open, or when you choose Back up
+        now. Keep the recovery code separately. Turning off automatic backups leaves previous
+        snapshots in place.
+      </p>
+      <h2>Portable backup recovery</h2>
+      <p>New file exports use a password chosen on your device. If you enable email recovery,
+        Findora sends a random file key over a secure connection to its recovery service.
+        The service encrypts the key for your verified account and returns it for storage
+        inside the file. This means the service can recover the key. The file contents and
+        your backup password are not sent for email recovery. The original account and email
+        address are required. Older files and password-only files cannot use this option.</p>
+      <p>When requested, a code is sent only to your verified email address. A keyed check,
+        account ID, timestamp and attempt count are stored for verification. Codes expire
+        after ten minutes. Expired records are removed when new codes are requested or
+        the account is deleted. Email providers may retain messages. Save a password-only
+        copy before changing your email or deleting your account.</p>
+      <h2>Optional Hey Findora on the web</h2>
+      <p>When you opt in on a supported browser, speech recognition listens for a wake phrase
+        on the visible Home tab for one question. Your browser may send audio to its speech provider.
+        People nearby may hear the spoken answer. Stop listening or leave Home to end the session.</p>
+      <h2>Optional Hey Findora on Android</h2>
+      <p>
+        Enable listening on Home to keep the microphone active while the screen is locked or the app
+        is in the background. Findora checks for the phrase locally with Sherpa-ONNX. It does not
+        save or upload wake audio. A similar phrase or someone nearby can trigger it. Listening uses
+        battery. Stop from Home or the notification. Listening continues when you leave Home or
+        swipe away the app until stopped by you or Android.
+      </p>
+      <p>
+        With Findora Home visible and unlocked, a match can speak your first name and start a
+        separate command. Your device's speech and text-to-speech providers may process commands,
+        names and results online. Nearby people may hear locations. Locked phones require unlocking.
+        On supported Android phones, choosing Findora as the default assistant replaces the prior
+        assistant and lets a wake phrase bring Findora to the foreground while unlocked. Otherwise
+        tap the generic notification. Findora does not request another app’s screen contents for
+        this feature.
+      </p>
+      <h2>Optional app diagnostics</h2>
+      <p>
+        Contact us can record the last 40 steps for up to ten minutes when you start diagnostics.
+        Findora keeps screen labels, relative timing, connection changes and general error or
+        sign-in outcomes in memory. It does not capture screen images, form values, URLs, passwords
+        or inventory content. Clear the steps or reload to discard them. Steps you add to a contact
+        draft become part of the message. You can review or remove them before sending or sharing
+        it.
+      </p>
+      <p>
+        On the web and in the Android web interface, Share live steps with LogRocket sends screen
+        labels, elapsed times and outcome categories for up to ten minutes without visual replay.
+        Automatic replay is a separate, optional choice. If enabled, Findora starts LogRocket on
+        later visits for the same profile on this device, including anyone using the same guest
+        profile. If you allow signed-in replay, Findora sends your display name (including updates)
+        and a stable code derived from your profile ID to LogRocket so support can find your sessions.
+        Your name may come from Google or GitHub. An alias is used if no name is available.
+        Cloud profiles use the same code across devices. We do not send your email or original
+        profile ID for identification. Guest and steps-only sessions omit both the name and code. Replay can record clicks, scrolling, masked layouts on selected inventory screens,
+        navigation and outcome categories, console levels and selected request paths, methods and
+        status codes. Diagnostics include the app release. Replay flags slow or failed workspace requests.
+        You can add a replay link to a support draft. Sharing it connects the session to your contact details. Replay shows fixed interface labels and instructions. It masks personal content, images and input values and excludes account, vault and backup
+        contents, network headers and bodies, raw console arguments and automatic exception details.
+        LogRocket may use session cookies and process browser, device and connection information.
+        Turn off replay from the banner, Preferences or Contact us. Stopping or clearing local
+        steps does not remove data already sent. Contact support about removal.
+      </p>
+      <h2>Device and service providers</h2>
+      <p>
+        Camera and file access let you add photos, scan QR labels and attach receipts. Speech
+        recognition and spoken responses may send audio or text to your device’s speech provider.
+        You can type instead. If you enable reminders, notifications may expose item details on a
+        lock screen. Manage permissions in browser or device settings.
+      </p>
+      <p>
+        GitHub Pages serves the demo. Hosting, authentication and storage providers may process IP
+        addresses and technical logs when you connect. Checkout is disabled. If you check an earlier
+        test purchase, Supabase and Razorpay may process account or transaction identifiers and
+        payment or refund status.
+      </p>
+      <p>
+        Contact us prepares a draft locally. When signed in, choosing Email support sends your name,
+        verified email, topic, subject and message through Supabase to the Findora support inbox and
+        its administrator via Gmail. Support correspondence may remain in both mailboxes. Request
+        deletion through Contact us. If you share it, your selected messaging service and recipients
+        receive what you choose to send.
+      </p>
+      <h2>Retention, access and deletion</h2>
+      <p>
+        Delete items in Findora or clear app or site data to remove local copies. Clearing local
+        storage can permanently erase unsynced records and vault files. Signing out ends the local
+        session. It does not delete the cloud account, shared copies or backups. To remove a synced
+        item, delete it with personal sync enabled and confirm the sync finishes before clearing
+        local data. Clearing a browser alone leaves remote records intact. Remove family cards
+        separately and ask the workspace owner to manage shared records. Cloud records can remain
+        until deleted, and providers may retain logs and backup copies under their own retention
+        policies. Turn off automatic backups before removing stored copies through your cloud
+        provider.
+      </p>
+      <p>
+        You can
+        <a href="https://myaccount.google.com/connections">remove Findora’s Google connection</a> at
+        any time. Revoking access prevents future use of that grant but does not erase existing
+        data. To request cloud account or data deletion, use the
+        <a href="delete-account.html">Findora deletion instructions</a>. You can start without
+        signing in. Never include passwords, recovery keys or sign-in codes.
+      </p>
+
+      <footer>
+        <a href="./">Return to Findora</a> · <a href="./#/contact">Prepare a support request</a>
+      </footer>
+    </main>
+  </body>
+</html>

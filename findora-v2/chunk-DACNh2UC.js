@@ -1,0 +1,1 @@
+import{lr as D}from"./main-5S56AEXM.js";var o=D(`App`,{web:()=>import(`./chunk-PlGU4MKc.js`).then(e=>new e.AppWeb)});export{o as App};
