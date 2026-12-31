@@ -1,0 +1,1 @@
+import{or as D}from"./main-S4HYVLS4.js";var t=D(`Browser`,{web:()=>import(`./chunk-B3LDQSJK.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

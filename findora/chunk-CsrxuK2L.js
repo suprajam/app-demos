@@ -1,0 +1,1 @@
+import{or as D}from"./main-S4HYVLS4.js";var o=D(`App`,{web:()=>import(`./chunk-BGPgspre.js`).then(e=>new e.AppWeb)});export{o as App};
