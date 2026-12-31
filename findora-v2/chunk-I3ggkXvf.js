@@ -1,0 +1,1 @@
+import{fr as D}from"./main-3PTSVCT3.js";var o=D(`App`,{web:()=>import(`./chunk-CWWYaLVv.js`).then(e=>new e.AppWeb)});export{o as App};

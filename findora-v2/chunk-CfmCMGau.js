@@ -1,0 +1,1 @@
+import{fr as D}from"./main-3PTSVCT3.js";var t=D(`Browser`,{web:()=>import(`./chunk-wCKkYr_r.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
