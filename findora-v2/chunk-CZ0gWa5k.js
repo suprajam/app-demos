@@ -1,0 +1,1 @@
+import{lr as D}from"./main-AGU5CDQA.js";var t=D(`Browser`,{web:()=>import(`./chunk-cfK3SRk-.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

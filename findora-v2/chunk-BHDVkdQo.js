@@ -1,0 +1,1 @@
+import{lr as D}from"./main-AGU5CDQA.js";var o=D(`App`,{web:()=>import(`./chunk-DbYypbe-.js`).then(e=>new e.AppWeb)});export{o as App};
