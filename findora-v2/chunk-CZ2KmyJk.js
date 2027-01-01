@@ -1,0 +1,1 @@
+import{yr as D}from"./main-A5FWUJ3T.js";var t=D(`Browser`,{web:()=>import(`./chunk-DIwzbETY.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

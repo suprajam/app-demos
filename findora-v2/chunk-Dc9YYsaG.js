@@ -1,0 +1,1 @@
+import{yr as D}from"./main-A5FWUJ3T.js";var o=D(`App`,{web:()=>import(`./chunk-Df_bLGE4.js`).then(e=>new e.AppWeb)});export{o as App};
